@@ -28,3 +28,5 @@ published. Any changed catalogue must have a new revision and a valid signature.
 Please [report problems](https://github.com/TR4UNEXUS/Nexus-USB-HATS/issues) with
 the Manager/firmware versions and a diagnostic report. Help with reproducing
 problems, checking repairs and improving the guidance is welcome.
+
+The [title catalogue](titles/) identifies known base games, updates and DLC by title ID and content version.
