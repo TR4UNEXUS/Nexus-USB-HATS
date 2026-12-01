@@ -1,3 +1,29 @@
+# Nexus USB HATS NX3
+
+All three packs use NX3 and include Nexus Manager 0.2.70 for Switch.
+
+### Changes and fixes
+
+- Direct Play can now link trimmed XCI files that count one extra sector of padding at the end of the cartridge. This fixes the “could not read this game file from USB” error seen with ALICE＝ALICE ＆ BAD MEDICINE and other files with the same layout. Manager still checks that the game data is present.
+- If the upload finished but the HOME icon was missing, you can use the copy already on USB. After updating HATS, fully restart the Switch, open **Nexus Manager → Install Games → Direct NSP Link**, open the game’s folder and press **L** to link it.
+- During Wi-Fi Direct Play uploads, Switch Manager can now receive the next block while writing the previous one to USB. Windows Manager 0.1.36 shows when it is checking the file on the PC and when it is sending it over Wi-Fi. Actual transfer speed depends on your network and drive.
+
+### Choose one pack
+
+| Download | What you get |
+| --- | --- |
+| **Standard No-HOC** | Nexus USB support with the standard Hekate and Atmosphère appearance. Choose this if you use the usual clock settings. |
+| **Standard HOC** | The standard appearance plus Horizon OC and its overlay for clock controls. |
+| **Nexus-themed HOC** | Horizon OC with the Nexus Hekate menu, purple Atmosphère splash, and separate emuMMC and sysMMC launch icons. |
+
+Update with the HATS installer for your platform or extract your chosen pack to the root of your microSD. If you start Manager from a HOME icon, install `install/Nexus-Manager-0.2.70.nsp` from the pack. The homebrew menu uses the included NRO.
+
+Windows and Mac HATS installers for this release are 1.0.2 and 1.0.1 respectively. If the Mac installer skips CyberFoil, copy the `switch/CyberFoil-Nexus` folder from your pack to the same location on the microSD.
+
+The XCI fix passed checks with the reported file and with other cartridge layouts. An on-console launch and Wi-Fi speed measurement for NX3 are still pending. Please [report any bugs](https://github.com/TR4UNEXUS/Nexus-USB-HATS/issues) with your pack edition, drive model, what happened, and the relevant Nexus logs.
+
+---
+
 # Nexus USB HATS — 24 October 2026
 
 A ready-made toolbox for an already modified Nintendo Switch, bringing Nexus USB tools, homebrew apps and supporting files together in one pack.
