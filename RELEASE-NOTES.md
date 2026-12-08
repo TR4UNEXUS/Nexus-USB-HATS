@@ -1,3 +1,18 @@
+# Nexus USB HATS NX4
+
+Open **Nexus Manager → Direct Play**, choose **SMB** or **NFS**, and select a game folder. Manager groups the base game with its matching updates and DLC under one HOME icon. Keep the server at a fixed IP address or reserve its address in your router.
+
+- Save the HOME link on **microSD** to play from the server with the USB drive unplugged. The badge on the cover shows both the source and the link location.
+- Boot from **Hekate → Launch → CFW (emuMMC)** or **CFW (sysMMC)**. Both entries load the network reader. It gives Wi-Fi time to reconnect at launch.
+- Use **Nexus Manager for PC 0.1.45** to browse a paired Switch's network shares and link folders from the desktop. **Switch Manager 0.2.85** is included as an NRO and NSP in every pack.
+
+**Choose one pack.** Standard No-HOC uses the standard look. Standard HOC adds Horizon OC clock controls. Nexus-themed HOC adds the Nexus boot menu, splash and icons as well as those clock controls. All three include the USB Content overlay and CyberFoil Nexus.
+
+Please report bugs with the pack edition, the game, where its link is stored and the relevant Nexus logs. Remove server addresses, usernames and other private details before posting. [Report an issue](https://github.com/TR4UNEXUS/Nexus-USB-HATS/issues)
+
+
+---
+
 # Nexus USB HATS NX3
 
 All three packs use NX3 and include Nexus Manager 0.2.70 for Switch.
