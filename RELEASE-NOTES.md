@@ -1,15 +1,26 @@
 # Nexus USB HATS NX4
 
-Open **Nexus Manager → Direct Play**, choose **SMB** or **NFS**, and select a game folder. Manager groups the base game with its matching updates and DLC under one HOME icon. Keep the server at a fixed IP address or reserve its address in your router.
+Choose **one** NX4 pack for your microSD card. All five use the same NX4 version number.
 
-- Save the HOME link on **microSD** to play from the server with the USB drive unplugged. The badge on the cover shows both the source and the link location.
-- Boot from **Hekate → Launch → CFW (emuMMC)** or **CFW (sysMMC)**. Both entries load the network reader. It gives Wi-Fi time to reconnect at launch.
-- Use **Nexus Manager for PC 0.1.45** to browse a paired Switch's network shares and link folders from the desktop. **Switch Manager 0.2.85** is included as an NRO and NSP in every pack.
+| Download | What you get |
+| --- | --- |
+| [Standard No-HOC](https://github.com/TR4UNEXUS/Nexus-USB-HATS/releases/download/vNX4/Nexus-NX4-Standard-No-HOC.zip) | Standard menus and splash. Choose this for USB and network play with the usual clock settings. |
+| [Standard HOC](https://github.com/TR4UNEXUS/Nexus-USB-HATS/releases/download/vNX4/Nexus-NX4-Standard-HOC.zip) | Standard menus and splash, with Horizon OC clock controls. |
+| [Nexus-themed HOC](https://github.com/TR4UNEXUS/Nexus-USB-HATS/releases/download/vNX4/Nexus-NX4-Nexus-Themed-HOC.zip) | Horizon OC with the Nexus Hekate menu, launch icons and full-screen purple splash. |
+| [Nexus-themed HOC + Xenosphere](https://github.com/TR4UNEXUS/Nexus-USB-HATS/releases/download/vNX4/Nexus-NX4-Nexus-Themed-HOC-Xenosphere.zip) | Adds Xenosphere and Vista on emuMMC. Keeps the usual HOME menu. |
+| [Nexus-themed HOC + Xenosphere + CardsNX](https://github.com/TR4UNEXUS/Nexus-USB-HATS/releases/download/vNX4/Nexus-NX4-Nexus-Themed-HOC-Xenosphere-CardsNX.zip) | Includes Xenosphere and Vista on emuMMC, plus the CardsNX HOME menu on both CFW entries. |
 
-**Choose one pack.** Standard No-HOC uses the standard look. Standard HOC adds Horizon OC clock controls. Nexus-themed HOC adds the Nexus boot menu, splash and icons as well as those clock controls. All three include the USB Content overlay and CyberFoil Nexus.
+For Vista, open **Hekate → Launch → CFW (emuMMC)** in either Xenosphere edition. The sysMMC entry uses standard NX4.
 
-Please report bugs with the pack edition, the game, where its link is stored and the relevant Nexus logs. Remove server addresses, usernames and other private details before posting. [Report an issue](https://github.com/TR4UNEXUS/Nexus-USB-HATS/issues)
+### Changes in NX4
 
+- Every pack includes **Nexus Manager 0.2.86** for Switch, **CyberFoil Nexus** and the **Nexus USB Content** overlay.
+- Open **Ultrahand → NX-FanControl** to see the temperature and adjust the fan. The service retries when the fan controller is busy and the overlay tells you if a change fails.
+- The three themed editions show the purple **1280 × 720** splash from Atmosphère. Public packs include the normal Hekate Launch entries for emuMMC, sysMMC and Stock.
+- In **Nexus Manager → Direct Play**, select an SMB or NFS game folder to group the base, updates and DLC under one HOME icon. Save the link on microSD to play with USB unplugged. Give the server a fixed IP address or reserve its address in your router. Both CFW Launch entries include the network reader.
+- Nexus Manager for PC 0.1.45 can browse the paired Switch’s network shares and link a folder from the desktop.
+
+If something goes wrong, include the pack name, what you were doing, the error and the relevant Nexus logs. For Direct Play, also include the game and where you saved its link. Remove private server and account details before posting. [Report a bug](https://github.com/TR4UNEXUS/Nexus-USB-HATS/issues)
 
 ---
 
