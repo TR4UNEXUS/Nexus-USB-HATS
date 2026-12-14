@@ -1,3 +1,33 @@
+# Nexus USB HATS NX5
+
+Choose **one** NX5 pack for your microSD card. All five use the same NX5 version number.
+
+| Download | What you get |
+| --- | --- |
+| [Standard No-HOC](https://github.com/TR4UNEXUS/Nexus-USB-HATS/releases/download/vNX5/Nexus-NX5-Standard-No-HOC.zip) | Standard menus and splash. Choose this for USB and network play with the usual clock settings. |
+| [Standard HOC](https://github.com/TR4UNEXUS/Nexus-USB-HATS/releases/download/vNX5/Nexus-NX5-Standard-HOC.zip) | Standard menus and splash, with Horizon OC clock controls. |
+| [Nexus-themed HOC](https://github.com/TR4UNEXUS/Nexus-USB-HATS/releases/download/vNX5/Nexus-NX5-Nexus-Themed-HOC.zip) | Horizon OC with the Nexus Hekate menu, launch icons and full-screen purple splash. |
+| [Nexus-themed HOC + Xenosphere](https://github.com/TR4UNEXUS/Nexus-USB-HATS/releases/download/vNX5/Nexus-NX5-Nexus-Themed-HOC-Xenosphere.zip) | Adds Xenosphere and Vista on emuMMC. Keeps the usual HOME menu. |
+| [Nexus-themed HOC + Xenosphere + CardsNX](https://github.com/TR4UNEXUS/Nexus-USB-HATS/releases/download/vNX5/Nexus-NX5-Nexus-Themed-HOC-Xenosphere-CardsNX.zip) | Includes Xenosphere and Vista on emuMMC, plus the CardsNX HOME menu on both CFW entries. |
+
+For Vista, open **Hekate → Launch → CFW (emuMMC)** in either Xenosphere edition. The sysMMC entry uses standard NX5.
+
+### Changes in NX5
+
+- NX5 supports Switch firmware **23.6.0** with Nexus Atmosphere **1.12.3** and Hekate **6.5.6**.
+- All five packs start **SaltyNX 2.1.4 Games Only**. It uses a list of 9,703 game IDs and skips system applets, detected homebrew and unlisted titles. Games outside the list run without SaltyNX features.
+- The filter is designed to prevent keyboard freezes when you press OK in apps like DBI. It passed automated checks. Please let us know how it works on your console.
+- **Nexus Manager 0.2.89** adds NX5 support for PC imports and improves handling of game names and streamed installs. The Windows, Mac and Linux downloads include **PC Manager 0.1.48**.
+- HOC editions include Horizon OC **2.6.2**. The themed editions use the full-screen purple **1280 × 720** splash in Atmosphère. All editions include NX-FanControl and the USB Content overlay.
+
+Back up your microSD before updating. If you have custom SaltyNX exceptions, keep a copy of `SaltySD/exceptions.txt` before manually extracting the ZIP. Boot from **Hekate → Launch**. To update Manager on HOME, install `install/Nexus-Manager-0.2.89.nsp` as well.
+
+**If the keyboard still freezes**, power off and rename `atmosphere/contents/0000000000534C56/flags/boot2.flag` to `boot2.flag.off` on the microSD, then restart. This disables SaltyNX and its plugins. Restore the filename and reboot to turn them back on.
+
+[Report a problem](https://github.com/TR4UNEXUS/Nexus-USB-HATS/issues) with the pack name, firmware, app or game, and steps to reproduce it. For keyboard freezes include how you opened the app and whether turning off SaltyNX helped. Remove personal details and server addresses from logs before posting.
+
+---
+
 # Nexus USB HATS NX4
 
 Choose **one** NX4 pack for your microSD card. All five use the same NX4 version number.
