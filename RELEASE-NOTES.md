@@ -1,105 +1,65 @@
-# Nexus USB HATS NX5
+# Nexus USB HATS NX5.1
 
-Choose **one** NX5 pack for your microSD card. All five use the same NX5 version number.
-
-| Download | What you get |
-| --- | --- |
-| [Standard No-HOC](https://github.com/TR4UNEXUS/Nexus-USB-HATS/releases/download/vNX5/Nexus-NX5-Standard-No-HOC.zip) | Standard menus and splash. Choose this for USB and network play with the usual clock settings. |
-| [Standard HOC](https://github.com/TR4UNEXUS/Nexus-USB-HATS/releases/download/vNX5/Nexus-NX5-Standard-HOC.zip) | Standard menus and splash, with Horizon OC clock controls. |
-| [Nexus-themed HOC](https://github.com/TR4UNEXUS/Nexus-USB-HATS/releases/download/vNX5/Nexus-NX5-Nexus-Themed-HOC.zip) | Horizon OC with the Nexus Hekate menu, launch icons and full-screen purple splash. |
-| [Nexus-themed HOC + Xenosphere](https://github.com/TR4UNEXUS/Nexus-USB-HATS/releases/download/vNX5/Nexus-NX5-Nexus-Themed-HOC-Xenosphere.zip) | Adds Xenosphere and Vista on emuMMC. Keeps the usual HOME menu. |
-| [Nexus-themed HOC + Xenosphere + CardsNX](https://github.com/TR4UNEXUS/Nexus-USB-HATS/releases/download/vNX5/Nexus-NX5-Nexus-Themed-HOC-Xenosphere-CardsNX.zip) | Includes Xenosphere and Vista on emuMMC, plus the CardsNX HOME menu on both CFW entries. |
-
-For Vista, open **Hekate → Launch → CFW (emuMMC)** in either Xenosphere edition. The sysMMC entry uses standard NX5.
-
-### Changes in NX5
-
-- NX5 supports Switch firmware **23.6.0** with Nexus Atmosphere **1.12.3** and Hekate **6.5.6**.
-- All five packs start **SaltyNX 2.1.4 Games Only**. It uses a list of 9,703 game IDs and skips system applets, detected homebrew and unlisted titles. Games outside the list run without SaltyNX features.
-- The filter is designed to prevent keyboard freezes when you press OK in apps like DBI. It passed automated checks. Please let us know how it works on your console.
-- **Nexus Manager 0.2.89** adds NX5 support for PC imports and improves handling of game names and streamed installs. The Windows, Mac and Linux downloads include **PC Manager 0.1.48**.
-- HOC editions include Horizon OC **2.6.2**. The themed editions use the full-screen purple **1280 × 720** splash in Atmosphère. All editions include NX-FanControl and the USB Content overlay.
-
-Back up your microSD before updating. If you have custom SaltyNX exceptions, keep a copy of `SaltySD/exceptions.txt` before manually extracting the ZIP. Boot from **Hekate → Launch**. To update Manager on HOME, install `install/Nexus-Manager-0.2.89.nsp` as well.
-
-**If the keyboard still freezes**, power off and rename `atmosphere/contents/0000000000534C56/flags/boot2.flag` to `boot2.flag.off` on the microSD, then restart. This disables SaltyNX and its plugins. Restore the filename and reboot to turn them back on.
-
-[Report a problem](https://github.com/TR4UNEXUS/Nexus-USB-HATS/issues) with the pack name, firmware, app or game, and steps to reproduce it. For keyboard freezes include how you opened the app and whether turning off SaltyNX helped. Remove personal details and server addresses from logs before posting.
-
----
-
-# Nexus USB HATS NX4
-
-Choose **one** NX4 pack for your microSD card. All five use the same NX4 version number.
+Choose **one** NX5.1 pack for your microSD card. All five support Switch firmware up to 23.6.0 with Atmosphère 1.12.3.
 
 | Download | What you get |
 | --- | --- |
-| [Standard No-HOC](https://github.com/TR4UNEXUS/Nexus-USB-HATS/releases/download/vNX4/Nexus-NX4-Standard-No-HOC.zip) | Standard menus and splash. Choose this for USB and network play with the usual clock settings. |
-| [Standard HOC](https://github.com/TR4UNEXUS/Nexus-USB-HATS/releases/download/vNX4/Nexus-NX4-Standard-HOC.zip) | Standard menus and splash, with Horizon OC clock controls. |
-| [Nexus-themed HOC](https://github.com/TR4UNEXUS/Nexus-USB-HATS/releases/download/vNX4/Nexus-NX4-Nexus-Themed-HOC.zip) | Horizon OC with the Nexus Hekate menu, launch icons and full-screen purple splash. |
-| [Nexus-themed HOC + Xenosphere](https://github.com/TR4UNEXUS/Nexus-USB-HATS/releases/download/vNX4/Nexus-NX4-Nexus-Themed-HOC-Xenosphere.zip) | Adds Xenosphere and Vista on emuMMC. Keeps the usual HOME menu. |
-| [Nexus-themed HOC + Xenosphere + CardsNX](https://github.com/TR4UNEXUS/Nexus-USB-HATS/releases/download/vNX4/Nexus-NX4-Nexus-Themed-HOC-Xenosphere-CardsNX.zip) | Includes Xenosphere and Vista on emuMMC, plus the CardsNX HOME menu on both CFW entries. |
+| [Standard No-HOC](https://github.com/TR4UNEXUS/Nexus-USB-HATS/releases/download/vNX5.1/Nexus-NX5.1-Standard-No-HOC.zip) | Standard menus and splash. Choose this for USB and network play with the usual clock settings. |
+| [Standard HOC](https://github.com/TR4UNEXUS/Nexus-USB-HATS/releases/download/vNX5.1/Nexus-NX5.1-Standard-HOC.zip) | Standard menus and splash, with Horizon OC clock controls. |
+| [Nexus-themed HOC](https://github.com/TR4UNEXUS/Nexus-USB-HATS/releases/download/vNX5.1/Nexus-NX5.1-Nexus-Themed-HOC.zip) | Horizon OC with the Nexus Hekate menu, launch icons and full-screen purple splash. |
+| [Nexus-themed HOC + Xenosphere](https://github.com/TR4UNEXUS/Nexus-USB-HATS/releases/download/vNX5.1/Nexus-NX5.1-Nexus-Themed-HOC-Xenosphere.zip) | Adds Xenosphere and Vista on emuMMC. Keeps the usual HOME menu. |
+| [Nexus-themed HOC + Xenosphere + CardsNX](https://github.com/TR4UNEXUS/Nexus-USB-HATS/releases/download/vNX5.1/Nexus-NX5.1-Nexus-Themed-HOC-Xenosphere-CardsNX.zip) | Includes Xenosphere and Vista on emuMMC, plus the CardsNX HOME menu on both CFW entries. |
 
-For Vista, open **Hekate → Launch → CFW (emuMMC)** in either Xenosphere edition. The sysMMC entry uses standard NX4.
+For Vista, open **Hekate → Launch → CFW (emuMMC)** in either Xenosphere edition. The sysMMC entry uses standard NX5.1.
 
-### Changes in NX4
+## What changed
 
-- Every pack includes **Nexus Manager 0.2.86** for Switch, **CyberFoil Nexus** and the **Nexus USB Content** overlay.
-- Open **Ultrahand → NX-FanControl** to see the temperature and adjust the fan. The service retries when the fan controller is busy and the overlay tells you if a change fails.
-- The three themed editions show the purple **1280 × 720** splash from Atmosphère. Public packs include the normal Hekate Launch entries for emuMMC, sysMMC and Stock.
-- In **Nexus Manager → Direct Play**, select an SMB or NFS game folder to group the base, updates and DLC under one HOME icon. Save the link on microSD to play with USB unplugged. Give the server a fixed IP address or reserve its address in your router. Both CFW Launch entries include the network reader.
-- Nexus Manager for PC 0.1.45 can browse the paired Switch’s network shares and link a folder from the desktop.
+- NX5.1 adds an optional check for rebuilt network games. It targets an issue where some LZ4-compressed NSPs worked from USB but failed to launch over SMB. **The launch fix still needs confirmation on a real Switch.**
+- Each NX5.1 pack includes **Nexus Manager 0.2.93** for the homebrew menu and HOME. [PC Manager 0.1.52](https://github.com/TR4UNEXUS/Nexus-Manager-PC/releases/tag/v0.1.52) recognises the new version number.
+- **RoomCircuit 0.9.21** starts when you choose Start RoomCircuit. NX-FanControl is no longer bundled in NX5.1. Extracting a ZIP over an existing card can leave older modules in place.
 
-If something goes wrong, include the pack name, what you were doing, the error and the relevant Nexus logs. For Direct Play, also include the game and where you saved its link. Remove private server and account details before posting. [Report a bug](https://github.com/TR4UNEXUS/Nexus-USB-HATS/issues)
+## How to update
 
----
+Back up your microSD card. Choose one pack, merge it into the card root and restart through **Hekate → Launch**. Keep your Nintendo, emuMMC and USB library folders. If you use Manager on HOME, run its app update or install the included `install/Nexus-Manager-0.2.93.nsp`. Copying the ZIP updates the homebrew app only.
 
-# Nexus USB HATS NX3
+## Trying a rebuilt game over SMB
 
-All three packs use NX3 and include Nexus Manager 0.2.70 for Switch.
+1. Open Nexus Manager **0.2.93**. If you trust your own files, open **Install games** and enable **Allow modified game headers** and **Verify rebuilt network games**. Leave these options off for normal games.
+2. Choose **Direct Play → SMB**, save the link on **microSD** and link the game folder again, even if it already appears on HOME.
+3. The first check can read the entire game. It stays on your server. Keep the server online when launching. File checks cannot confirm who made a package.
 
-### Changes and fixes
+If a game still fails, include the edition, game, update version and the stage that failed. Share the relevant lines from `/switch/nexusmanager/nexus.log` and any matching crash report after removing personal details, server addresses and passwords.
 
-- Direct Play can now link trimmed XCI files that count one extra sector of padding at the end of the cartridge. This fixes the “could not read this game file from USB” error seen with ALICE＝ALICE ＆ BAD MEDICINE and other files with the same layout. Manager still checks that the game data is present.
-- If the upload finished but the HOME icon was missing, you can use the copy already on USB. After updating HATS, fully restart the Switch, open **Nexus Manager → Install Games → Direct NSP Link**, open the game’s folder and press **L** to link it.
-- During Wi-Fi Direct Play uploads, Switch Manager can now receive the next block while writing the previous one to USB. Windows Manager 0.1.36 shows when it is checking the file on the PC and when it is sending it over Wi-Fi. Actual transfer speed depends on your network and drive.
+### RoomCircuit 0.9.21
 
-### Choose one pack
+If you use `ldn_mitm`, back up `atmosphere/contents/4200000000000010` before updating. RoomCircuit uses this folder.
 
-| Download | What you get |
-| --- | --- |
-| **Standard No-HOC** | Nexus USB support with the standard Hekate and Atmosphère appearance. Choose this if you use the usual clock settings. |
-| **Standard HOC** | The standard appearance plus Horizon OC and its overlay for clock controls. |
-| **Nexus-themed HOC** | Horizon OC with the Nexus Hekate menu, purple Atmosphère splash, and separate emuMMC and sysMMC launch icons. |
+#### Before you play
 
-Update with the HATS installer for your platform or extract your chosen pack to the root of your microSD. If you start Manager from a HOME icon, install `install/Nexus-Manager-0.2.70.nsp` from the pack. The homebrew menu uses the included NRO.
+1. Connect both consoles to the internet and use the same game update. Close the game before starting RoomCircuit.
+2. Open the homebrew menu, select **Start RoomCircuit** and press **A**. If needed, hold **R** while launching a game to open the full homebrew menu. If the starter says the service is on but the lobby doesn’t open, select **RoomCircuit** from the menu.
+3. Host or join a room, then open the game and choose **Local Wireless**. During a game, press both sticks together (**LS + RS**) to open Ultrahand and select **RoomCircuit**. If you changed your shortcut, use your own.
 
-Windows and Mac HATS installers for this release are 1.0.2 and 1.0.1 respectively. If the Mac installer skips CyberFoil, copy the `switch/CyberFoil-Nexus` folder from your pack to the same location on the microSD.
+**To turn it off**, restart the Switch. Closing the app or using sleep mode keeps the service running. If typing still freezes, restart and try DBI or Sphaira before starting RoomCircuit. Please report which app you used and whether RoomCircuit was running.
 
-The XCI fix passed checks with the reported file and with other cartridge layouts. An on-console launch and Wi-Fi speed measurement for NX3 are still pending. Please [report any bugs](https://github.com/TR4UNEXUS/Nexus-USB-HATS/issues) with your pack edition, drive model, what happened, and the relevant Nexus logs.
+#### Host a game
 
----
+1. In the RoomCircuit lobby, press **Y** beside **Hosting line**. Pick a server with a low ping and press **A**.
+2. Start your game, choose **Local Wireless** and create a room.
+3. If you set a password, open RoomCircuit again and press **Y** beside **My room**. You can share it in the lobby or keep it hidden and tell your friends privately.
 
-# Nexus USB HATS — 24 October 2026
+#### Join a friend
 
-A ready-made toolbox for an already modified Nintendo Switch, bringing Nexus USB tools, homebrew apps and supporting files together in one pack.
+1. Select your friend’s room in the RoomCircuit lobby and press **A**. If your game is already open, you can use **Ultrahand → RoomCircuit → Join room**.
+2. Return to the game, open **Local Wireless** and search for the room. Enter the password if prompted.
 
-## Download
+**Using a link code?** Both players should choose the same RoomCircuit server, enter the same code in the game and start local matchmaking.
 
-- **Nexus-USB-HATS-2026.10.24.zip** — the Switch software pack.
-- **Nexus-USB-Formatter-1.6.1.exe** — the separate Windows USB preparation utility (the supplied application identifies itself as a test build).
-- **SHA256SUMS.txt** — checksums for verifying the downloads.
+If a room doesn’t appear, check that both players are on the same server and game update. See the [RoomCircuit guide](https://github.com/SEc-123/Roomcircuit_lanywhere-selfhost#play) for more help. Installing a separate RoomCircuit update may replace the Nexus patch.
 
-Select the named HATS ZIP under **Assets**. GitHub's automatic “Source code” ZIP and TAR.GZ downloads contain repository documentation.
 
-## Included Nexus components
+[Report a problem](https://github.com/TR4UNEXUS/Nexus-USB-HATS/issues) · [Switch Manager](https://github.com/TechRepairs4U/Nexus-Manager/releases/tag/v0.2.93) · [Checksums](https://github.com/TR4UNEXUS/Nexus-USB-HATS/releases/download/vNX5.1/SHA256SUMS.txt)
 
-USB Loader 0.7.29, Nexus Manager 0.1.1, Goldleaf NEXUS USB 1.2.1-G2 and DBI 864, alongside the supplied Atmosphère/Hekate files and homebrew utilities.
+The [NX5.1 firmware source changes](https://github.com/TR4UNEXUS/Nexus-USB-HATS/releases/download/vNX5.1/Nexus-NX5.1-source.patch) apply to [the NX5 source](https://github.com/TR4UNEXUS/Nexus-Atmosphere/tree/7a3efa934342f01512ee1a37513f94562ff40189).
 
-## Public package preparation
-
-Console backups, encryption key files, personal saves, account and connection settings, paired-device data, local USB preferences, logs, caches and old local backups have been excluded. Personal file-browser history was cleared. The USB content enabled setting was retained. Original private files were not changed.
-
-The ZIP passed an archive integrity check, and SHA-256 checksums were generated. Programs were not run or rebuilt, and console compatibility was not tested during packaging. Back up your setup before making changes. The formatter's **Erase / Format** option deletes files on the selected USB drive.
-
-See the [README](https://github.com/TR4UNEXUS/Nexus-USB-HATS#readme) for the plain-English overview and credits.
+[Previous NX5 release](https://github.com/TR4UNEXUS/Nexus-USB-HATS/releases/tag/vNX5)
